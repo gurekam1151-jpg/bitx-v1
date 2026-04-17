@@ -16,6 +16,7 @@ BitX is a custom scripting language for XLinux.
 ### 1. Clone the repository
 
 git clone https://github.com/gurekam1151-jpg/bitx-v1.git
+
 cd bitx-v1
 
 ### 2. make an temporary bin folder * 
