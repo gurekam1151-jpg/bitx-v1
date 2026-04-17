@@ -1,0 +1,15 @@
+add.mod {draw}
+
+x=0
+
+if x<1
+txt (104+=101+=108+=108+=111)
+end
+
+repeat_for(3)
+txt (33+=33+=33)
+end
+
+draw[triangle, 3, 3]
+
+draw.hold()
